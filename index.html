@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Brain Teaser Game for Kids</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Brain Teaser Game</h1>
+
+        <div class="controls">
+            <div class="difficulty-section">
+                <label for="difficulty">Difficulty Level:</label>
+                <select id="difficulty">
+                    <option value="easy">Easy</option>
+                    <option value="medium">Medium</option>
+                    <option value="hard">Hard</option>
+                </select>
+            </div>
+
+            <div class="theme-section">
+                <label for="theme">Theme:</label>
+                <input type="text" id="theme" placeholder="e.g., Disney, Animals, Space">
+                <button id="generateThemed" class="btn btn-theme">Generate Themed Teasers</button>
+            </div>
+
+            <button id="generateRandom" class="btn btn-primary">Generate 10 Random Teasers</button>
+        </div>
+
+        <div id="teasersContainer" class="teasers-container"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
